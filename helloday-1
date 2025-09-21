@@ -1,0 +1,20 @@
+#include<stdio.h>
+int main() { 
+char nanme[30]; 
+int age; 
+	printf("Enter your name:");
+        scanf("%29s",name);
+
+        printf("Enter your age:");
+        scanf("%d",age);
+
+
+        printf("What's your hobby:");
+        scanf("%29s",hobby);
+
+
+       printf("\nHello, %s! You are %d years old.\n", name , age);
+
+
+       return 0;
+}
